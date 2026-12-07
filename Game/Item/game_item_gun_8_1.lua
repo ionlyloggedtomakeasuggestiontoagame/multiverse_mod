@@ -23,6 +23,7 @@ function p.use_common(mode)
     local col = std.vec(0.0, 0.0, 0.0) --Color
     if( mode == 1 ) then col = std.vec(0.0, 1.0, 0.0) end
     if( mode == 2 ) then col = std.vec(0.0, 1.0, 0.5) end
+    if( mode == 3 ) then col = std.vec(0.0, 1.0, 1) end
     --
     local args = {}
     args.level = viewer_level
@@ -55,6 +56,22 @@ function p.use_common(mode)
 
     if( mode == 2 ) then
         game_top2.damage_player(true, 100) --Raw damage.
+    end
+    if mode == 3 then
+        local ments = ga_ment_sphere_query(
+        viewer_level, viewer_level-5, viewer_level,
+        lp, radius)
+        local rats = {"ment_monster_rat_bilge_minor","ment_monster_rat_minor","ment_monster_rat_lesser","ment_monster_rat","ment_monster_rat_greater","ment_monster_rat_ghost","ment_monster_rat_twisted","ment_monster_king_rat"}
+        for k,v in pairs(ments) do
+            local ment_inst_id = v.inst_id
+            for i,d in ipairs(rats) do
+                if ga_ment_get_type(ment_inst_id) == d then
+                    game_ment_health.take_damage(ment_inst_id,damage*10000)
+                end
+            end
+        end
+        game_play_wep_sound.play(8,1)
+        game_play_wep_sound.play(8,2)
     end
 
     --Spending ammo.

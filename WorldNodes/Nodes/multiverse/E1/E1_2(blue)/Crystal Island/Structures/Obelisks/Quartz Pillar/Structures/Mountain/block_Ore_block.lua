@@ -38,7 +38,7 @@ function p.__main()
             for i = 1,3 do
             --they are in order
                 local chances = {0.5,
-                                0.75,
+                                0.9,
                                 0.99}
                 local rareores = {"block_Bismuth_Outside",
                                 "XAR_AMETHYST_GEM",

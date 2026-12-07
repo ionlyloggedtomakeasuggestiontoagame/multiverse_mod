@@ -14,6 +14,16 @@ function p.chunk(transform)
 end
 --i really wanna credit ezno on this, without him my sanity would be gone by now, i'd be stuck in the fbw myself
 
+function Move(x,y,z)
+    return function(blockpos)
+    for i = 1,16*16*16 do
+        blockpos[i].x = blockpos[i].x+x
+        blockpos[i].y = blockpos[i].y+y
+        blockpos[i].z = blockpos[i].z+z
+    end
+    return blockpos end
+end
+
 function Rotate2D(x,y,angle)
     local temp = nil
     temp = math.atan2(y,x)

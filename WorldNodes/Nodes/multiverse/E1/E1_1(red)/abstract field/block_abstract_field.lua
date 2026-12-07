@@ -22,7 +22,7 @@ function p.monsters()
         local y = randi(0,15)
         local z = randi(0,15)
         if not bt_get_is_solid_physically(get_pos(x,y,z)) then
-            local monster = {"ment_monster_twisted_fanatic","ment_monster_fanatic","ment_monster_abomination_blue","ment_monster_abomination_antiblue","ment_monster_blue_abstract_concept","ment_monster_green_abstract_concept","ment_monster_orange_abstract_concept","ment_monster_twisted_rat"}
+            local monster = {"ment_monster_twisted_fanatic","ment_monster_fanatic","ment_monster_abomination_blue","ment_monster_abomination_antiblue","ment_monster_blue_abstract_concept","ment_monster_green_abstract_concept","ment_monster_orange_abstract_concept","ment_monster_rat_twisted"}
             local monstertype = monster[randi(1,#monster)]
             ment_start(x,y,z,monstertype)
             ment_set_f("__radius",randi(1,2))

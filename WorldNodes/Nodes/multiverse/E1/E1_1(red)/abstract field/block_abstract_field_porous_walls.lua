@@ -18,7 +18,7 @@ function p.__main()
         local x = randi(1,14)
         local z = randi(1,14)
         if randf() < 1/16 then
-            local structures = {"block_ying_maze_ex","Key dungeon","block_code_maze_ex","block_void_growth_dungeon","block_duo_maze"}
+            local structures = {"block_ying_maze_ex","block_rat_maze_ex","Key dungeon","block_code_maze_ex","block_void_growth_dungeon","block_duo_maze"}
             local structuretype = structures[randi(1,#structures)]
             if structuretype == "Key dungeon" then
                 if randf() < 1/16 then

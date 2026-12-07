@@ -56,6 +56,9 @@ function p.floor()
         if (randf() < 0.5) then
             if (randf() < 1/16) then
                 local flowers = {"XAR_SMALL_BLUE_FLOWER","XAR_SMALL_2D_BLACK_FLOWER","XAR_SMALL_WHITE_FLOWER","XAR_SMALL_YELLOW_FLOWER","XAR_JUMBO_YELLOW_FLOWER"}
+                if fielddepth > 5 then
+                    flowers[#flowers+1] = "block_cow_field_church"
+                end
                 local flowertype = flowers[randi(1,#flowers)]
                 set_pos(x,y,0+height,flowertype)
             else

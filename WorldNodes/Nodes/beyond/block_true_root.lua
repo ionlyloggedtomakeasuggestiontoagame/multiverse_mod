@@ -20,5 +20,5 @@ function p.__main()
     --else
     --    set_gen_root_child(7,7,7,"block_true_root")
     --end
-    add_ment_f(7.5,7.5,7.5,"ment_white_void_box")
+    --add_ment_f(7.5,7.5,7.5,"ment_white_void_box")
 end

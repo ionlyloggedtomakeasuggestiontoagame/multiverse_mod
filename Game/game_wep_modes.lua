@@ -156,6 +156,7 @@ function p.get_wep_mode_name(wep, mode)
     if wep == 8 then
         if mode == 1 then return "EMP" end
         if mode == 2 then return "EMP With Damage" end
+        if mode == 3 then return "Cat EMP" end
     end
     if wep == 9 then
         if mode == 1 then return "High Damage" end
@@ -193,7 +194,7 @@ function p.get_max_mode(wep)
     --more!!! (add gun 5 one day when it has > 2 modes).
     --more!!! (add gun 6 one day when it has > 2 modes).
     if wep == 7 then return 5 end
-    --more!!! (add gun 8 one day when it has > 2 modes).
+    if wep == 8 then return 3 end
     if wep == 9 then return 3 end
     if wep == 0 then return 4 end
     return 2
@@ -726,6 +727,7 @@ function p.get_curved_damage_helper(wep, mode)
         local main_damage = game_difficulty_curve.curve_player_damage2(4+lev, 8)
         if mode == 1 then return 0 end
         if mode == 2 then return main_damage end
+        if mode == 3 then return main_damage^(1/3) end
     end
     if wep == 9 then
         local primary_damage = game_difficulty_curve.curve_player_damage2(4+lev, 1000)
@@ -842,6 +844,7 @@ function p.get_freeze_length(wep, mode)
         local main_len = 4 + lev
         if mode == 1 then return main_len end
         if mode == 2 then return main_len end
+        if mode == 3 then return main_len/3 end
     end
     ga_print("*** Error: wep " .. tostring(wep) .. " not yet handeled by game_wep_modes.get_freeze_length")
     ga_exit()
@@ -863,6 +866,7 @@ function p.get_radius(wep, mode)
         local main_radius = 16 + 4*lev
         if mode == 1 then return main_radius end
         if mode == 2 then return main_radius end
+        if mode == 3 then return main_radius/3 end
     end
     if wep == 9 then
         local lev = ga_get_i(var_str)

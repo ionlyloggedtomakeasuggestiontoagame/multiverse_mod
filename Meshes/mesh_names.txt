@@ -26,6 +26,7 @@ MonsterCuteGoblin          MonsterCuteGoblin          sphere.obj
 MonsterBloodBoyGreatest          MonsterBloodBoyGreatest          sphere.obj
 MonsterTwistedFanatic                  MonsterFanatic                  sphere_twisted.obj
 MonsterCommonCow                  MonsterCommonCow                  sphere_high.obj 
+MonsterHolyCow                  MonsterHolyCow                  sphere_high.obj 
 MonsterAmethystRock          MonsterAmethystRock          spike_ball_1.obj
 MonsterTopazRock          MonsterTopazRock          octahedron.obj
 MonsterEmeraldRock          MonsterEmeraldRock          octahedron.obj

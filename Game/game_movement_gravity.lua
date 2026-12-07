@@ -19,7 +19,7 @@ function p.enable()
         new_bot_to_eye, new_eye_to_top)
     if( not body_worked ) then
          --Aborting.
-        if ga_bt_get_physically_solid(ga_bp_to_bt(ga_get_viewer_level(),(std.get_adj_bp(ga_get_viewer_bp(ga_get_viewer_level()),5)))) == true then
+        if ga_bt_get_solid_physically(ga_bp_to_bt(ga_get_viewer_level(),(std.get_adj_bp(ga_get_viewer_bp(ga_get_viewer_level()),5)))) == true then
         ga_tele(ga_get_viewer_path(), std.vec_add(ga_get_viewer_offset(),std.vec(0,0,1)))
         else
         ga_tele(ga_get_viewer_path(), std.vec_add(ga_get_viewer_offset(),std.vec(0,0,-1)))

@@ -61,6 +61,7 @@ MonsterBloodBoyGreatest _ Monsters/monster_blood_boy_greatest.jpg
 MonsterCuteGoblin _ Monsters/monster_cute_goblin.jpg
 MonsterMadGoblin _ Monsters/monster_mad_goblin.jpg
 MonsterCommonCow _ Monsters/monster_common_cow.jpg
+MonsterHolyCow _ Monsters/monster_holy_cow.jpg
 MonsterAmethystRock _ Monsters/Crystal/monster_amethyst_rock.png
 MonsterTopazRock _ Monsters/Crystal/monster_topaz_rock.png
 MonsterEmeraldRock _ Monsters/Crystal/monster_emerald_rock.png

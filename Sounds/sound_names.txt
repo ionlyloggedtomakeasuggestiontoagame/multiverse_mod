@@ -7,3 +7,4 @@
 #Mp3 file can also be used (.mp3).
 
 shoot_7_5               Shoot/(homemade)_shoot_7_2_lower.ogg
+shoot_8_3               Shoot/(homemade)_shoot_8_1.ogg

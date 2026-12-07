@@ -616,6 +616,8 @@ b xar.player.gun8.mode1.has      true
 b xar.player.gun8.mode1.equipped true
 b xar.player.gun8.mode2.has      true
 b xar.player.gun8.mode2.equipped true
+b xar.player.gun8.mode3.has      false
+b xar.player.gun8.mode3.equipped false
 #
 i xar.player.gun8.last_mode      1
 i xar.player.gun8.last_last_mode 2
