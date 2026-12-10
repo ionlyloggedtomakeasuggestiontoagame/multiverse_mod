@@ -18,4 +18,4 @@ player_offset   8.0 8.0 14.5
 # and entering the command "path dump".
 # This prints the chunk path to "Output/path.txt".
 # The chunk_path can then be copied and pasted here:
-chunk_path 777_777_777
+chunk_path 777_777_777_777_3d0_787_777_777_777_777_777_2a9_313_5b7_f2c_aed_d57_786_866_777_967_240_620_5dc_887_7b2_777_777_777_888_888_769_4c9_884_777_222_77c_12a
