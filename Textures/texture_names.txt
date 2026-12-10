@@ -37,6 +37,18 @@ block_deco1_shade1 _ Blocks/block_deco1_shade1.jpg
 block_infinity_blue  _  Blocks/block_infinity_blue.jpg
 block_infinity_pink  _  Blocks/block_infinity_pink.jpg
 
+
+##areas
+block_E1_green  _  Blocks/block_E1_green.jpg
+block_E2_green  _  Blocks/block_E2_green.jpg
+block_E3_green  _  Blocks/block_E3_green.jpg
+block_E1_yellow  _  Blocks/block_E1_yellow.jpg
+block_E2_yellow  _  Blocks/block_E2_yellow.jpg
+block_E3_yellow  _  Blocks/block_E3_yellow.jpg
+block_E1_red  _  Blocks/block_E1_red.jpg
+block_E2_red  _  Blocks/block_E2_red.jpg
+block_E3_red  _  Blocks/block_E3_red.jpg
+
 ##misc
 block_shawvoland  _  Blocks/block_shawvoland.jpg
 block_byork  _  Blocks/block_byork.jpg
@@ -47,7 +59,6 @@ block_field_barrier a Blocks/block_field_barrier.png
 block_infinity_locked  _  Blocks/block_infinity_locked.jpg
 block_sky_clouds  _  Blocks/block_sky_clouds.jpg
 block_cheese  _  Blocks/block_cheese.jpg
-block_E1_green  _  Blocks/block_E1_green.jpg
 block_metronome_tick  _  Blocks/block_metronome_tick.jpg
 block_metronome_tack  _  Blocks/block_metronome_tack.jpg
 lock_green _ Blocks/lock_green.jpg
@@ -77,6 +88,25 @@ MonsterKingRat _ Monsters/monster_king_rat.jpg
 vault_door_image _ Pictures/vault_door_image.jpg
 risk_of_head_injuries1 _ Pictures/warning_sign_1.jpg
 ruby_programming_language a Pictures/Ruby_programming_language.png
+
+##E1
+
+E1_mucube _ Pictures/E1/E1_mucube.png
+E1_abstractfields _ Pictures/E1/E1_abstractfields.png
+E1_bubblegum _ Pictures/E1/E1_bubblegum.png
+E1_duomaze _ Pictures/E1/E1_duomaze.png
+E1_oddmaze _ Pictures/E1/E1_oddmaze.png
+E1_forestbubble _ Pictures/E1/E1_forestbubble.png
+E1_tickdungeon _ Pictures/E1/E1_tickdungeon.png
+E1_voiddungeon _ Pictures/E1/E1_voiddungeon.png
+E1_amalgam _ Pictures/E1/E1_amalgam.png
+E1_code _ Pictures/E1/E1_code.png
+E1_glitch _ Pictures/E1/E1_glitch.png
+E1_keylock _ Pictures/E1/E1_keylock.png
+E1_minigun _ Pictures/E1/E1_minigun.png
+E1_rubber _ Pictures/E1/E1_rubber.png
+E1_sierpinski _ Pictures/E1/E1_sierpinski.png
+E1_ying _ Pictures/E1/E1_ying.png
 
 ##############################################
 #                 bents

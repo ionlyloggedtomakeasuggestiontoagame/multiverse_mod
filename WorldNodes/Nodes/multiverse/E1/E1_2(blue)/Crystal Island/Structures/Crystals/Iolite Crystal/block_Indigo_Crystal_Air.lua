@@ -37,7 +37,7 @@ function p.__main()
                     add_bent(x,y,z,"bent_base_ring_red")
                 end
             else
-                add_bent_s(x,y,z,"bent_base_txt","There is a chance of 1/75 one of these blocks is a topaz.")
+                add_bent_s(x,y,z,"bent_base_txt","There is a chance of 1/75 one of these blocks is a iolite.")
             end
         end
      end

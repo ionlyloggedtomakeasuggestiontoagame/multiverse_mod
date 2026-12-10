@@ -12,6 +12,7 @@ function p.__main()
         create_rect("XAR_SOLID_BORING",0,i,15,15,i,15)
         create_rect("XAR_SOLID_BORING",i,0,15,i,15,15)
     end
-    create_rect("block_burnlands_great_walls",0,0,10,15,15,10)
+    create_rect("block_burnlands_great_walls",0,0,1,15,15,10)
+    create_rect("block_burnlands_grate",0,0,0,15,15,0)
     add_bent(7,7,11, "bent_base_ring_green")
 end

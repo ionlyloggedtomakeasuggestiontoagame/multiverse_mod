@@ -1,0 +1,95 @@
+function p.__get_is_solid() return false end
+function p.__get_tex() return "" end
+
+function p.__main()
+    set_default_block("block_E1_mixair")
+    --main parts
+    create_rect("block_E1_1_library_wall",2,2,0,6,6,12)
+    create_rect("block_E1_2_library_wall",9,9,0,13,13,12)
+    add_bent_s(4,4,15,"bent_base_txt","This is the ^x00ff00E1/1 Library:\n\n ^!The library for the E1 zone of the multiverse.\n\nThe entrance is at the bottom.")
+    add_bent_s(11,11,15,"bent_base_txt","This is the ^x00ff00E1/2 Library:\n\n ^!The library for the E1 zone of the multiverse.\n\nThe entrance is at the bottom.")
+    add_bent(4,4,13,"bent_base_save")
+    add_bent(11,11,13,"bent_base_save")
+    --entrance
+    set_pos(6,4,1,"XAR_TOLL_X_300")
+    set_pos(9,11,1,"XAR_TOLL_X_300")
+    set_pos(4,6,1,"XAR_TOLL_Y_300")
+    set_pos(11,9,1,"XAR_TOLL_Y_300")
+    set_pos(6,4,0,"XAR_SOLID_BORING")
+    set_pos(9,11,0,"XAR_SOLID_BORING")
+    set_pos(4,6,0,"XAR_SOLID_BORING")
+    set_pos(11,9,0,"XAR_SOLID_BORING")
+    set_pos(5,4,1,"XAR_EMPTY_BORING")
+    set_pos(4,5,1,"XAR_EMPTY_BORING")
+    set_pos(11,10,1,"XAR_EMPTY_BORING")
+    set_pos(10,11,1,"XAR_EMPTY_BORING")
+    set_pos(4,4,1,"block_E1_library_welcome")
+    set_pos(11,11,1,"block_E1_library_welcome")
+    --library tops
+    set_pos(2,2,13,"XAR_SOLID_BORING_NUM_1")
+    set_pos(2,2,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(2,2,15,"block_E1_green_boring")
+    set_pos(2,6,13,"XAR_SOLID_BORING_NUM_1")
+    set_pos(2,6,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(2,6,15,"block_E1_green_boring")
+    set_pos(6,2,13,"XAR_SOLID_BORING_NUM_1")
+    set_pos(6,2,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(6,2,15,"block_E1_green_boring")
+    set_pos(6,6,13,"XAR_SOLID_BORING_NUM_1")
+    set_pos(6,6,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(6,6,15,"block_E1_green_boring")
+
+    set_pos(9,9,13,"XAR_SOLID_BORING_NUM_2")
+    set_pos(9,9,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(9,9,15,"block_E1_green_boring")
+    set_pos(9,13,13,"XAR_SOLID_BORING_NUM_2")
+    set_pos(9,13,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(9,13,15,"block_E1_green_boring")
+    set_pos(13,9,13,"XAR_SOLID_BORING_NUM_2")
+    set_pos(13,9,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(13,9,15,"block_E1_green_boring")
+    set_pos(13,13,13,"XAR_SOLID_BORING_NUM_2")
+    set_pos(13,13,14,"XAR_DAN_HOUSE_BLOCK_LIBRARY")
+    set_pos(13,13,15,"block_E1_green_boring")
+    create_rect("block_E1_1_library_wall",6,6,8,8,8,10)
+    create_rect("block_E1_2_library_wall",7,7,8,9,9,10)
+    create_rect("block_E1_2_library_wall",8,8,8,10,10,10)
+    create_rect("block_E1_1_library_wall",5,5,8,7,7,10)
+    create_rect("block_E1_1_library_wall",7,8,8,7,8,10)
+    --hallway
+    for i = 0,3 do
+        set_pos(7+i,5+i,9,"XAR_HINESBURG_GLASS_WALL")
+        set_pos(6+i,6+i,9,"XAR_EMPTY_BORING")
+        set_pos(5+i,7+i,9,"XAR_HINESBURG_GLASS_WALL")
+    end
+    for i = 0,4 do 
+        set_pos(5+i,6+i,9,"XAR_EMPTY_BORING")
+        set_pos(6+i,5+i,9,"XAR_EMPTY_BORING")
+    end
+    --E1_1 part
+    create_rect("block_E1_library_1_info",3,3,2,5,5,3)
+    create_rect("XAR_EMPTY_BORING",4,3,1,4,3,9)
+    create_rect("XAR_EMPTY_BORING",4,4,9,5,5,9)
+    block_set_s(4, 4, 2, "info", "abstract")
+    block_set_s(3, 5, 2, "info", "bubblegum")
+    block_set_s(4, 5, 2, "info", "forest")
+    block_set_s(5, 5, 2, "info", "tick")
+    block_set_s(3, 4, 2, "info", "duo")
+    block_set_s(5, 4, 2, "info", "odd")
+    block_set_s(3, 3, 2, "info", "void")
+    set_pos(5,3,2,"block_E1_1_library_wall")
+
+    block_set_s(3, 5, 3, "info", "amalgam")
+    block_set_s(4, 5, 3, "info", "sierpinski")
+    block_set_s(5, 5, 3, "info", "glitch")
+    block_set_s(3, 4, 3, "info", "code")
+    block_set_s(4, 4, 3, "info", "rubber")
+    block_set_s(5, 4, 3, "info", "ying")
+    block_set_s(3, 3, 3, "info", "keylock")
+    block_set_s(5, 3, 3, "info", "minigun")
+
+    --E1 mucube part and E2
+    set_pos(7,8,9,"block_E1_library_1_info")
+    block_set_s(7, 8, 9, "info", "mucube")
+    
+end

@@ -1,9 +1,9 @@
 function p.__get_is_solid()
-    return false
+    return true
 end
 
 function p.__get_tex()
-    return ""
+    return "block_metronome_tick"
 end
 
 function p.__main()

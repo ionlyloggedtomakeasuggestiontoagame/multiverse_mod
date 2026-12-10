@@ -14,7 +14,7 @@ function p.__main()
     chunk_set_i("depth", depth)
 
     if depth == 9 then
-        if(randf() < 1/128) then
+        if (randf() < 1/128) then
             set_pos(5,5,5,"XAR_SOLID_BORING")
         end
     end
@@ -22,6 +22,9 @@ function p.__main()
         base_blue_tele.set_blue_type_terminal(7,7,7)
         if(randf() < 1/128) then
             set_pos(5,5,5,"block_void_growth_dungeon_secret")
+            if randf() < 1/64 then
+                add_bent_s(5,5,7,"bent_base_txt","I wonder if it is possible to find something even rarer that can let me enter all this dust.")
+            end
         end
         if(randf() < 1/(2^12)) then
             if(randf() < 1/8) then

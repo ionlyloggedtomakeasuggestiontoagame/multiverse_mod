@@ -9,6 +9,16 @@ end
 function p.__main()
     set_default_block("block_burnlands_caves_top")
     create_sprinkles(0,0,0,15,15,15,1/64,"block_burnlands_caves_top_top")
+
+    if randf() < 1/4 then
+        local monster = {"ment_monster_imp","ment_monster_demon","ment_monster_lamprey_yellow","ment_monster_lamprey_red","ment_monster_lamprey"}
+        local monstertype = monster[randi(1,#monster)]
+        local x = randi(0,15)
+        local y = randi(0,15)
+        local z = randi(0,15)
+        add_ment(x,y,z, monstertype)
+    end
+
     --make caves
     caves_start()
     caves_set_5x5x5()
@@ -41,6 +51,28 @@ function p.__main()
                     end
                 end
             end
+        end
+    end
+
+    local chop = 1
+    local perlin = get_perlin_data_xy_tail(chop, 0)
+    cache_perlin_data_xy(1, perlin.seeds)
+    for x,y,z,rx,ry,rz in vchunk_bps(chop,0,0,0) do
+        local data = get_vchunk_data(chop,x,y,z)
+        srand(data.seed)
+        if perlin_noise_xy(1, x/2^(chop+4), y/2^(chop+4)) > 0.25 then
+            create_rect("XAR_YING_FOREST_AIR_TOP",rx,ry,0,rx,ry,15)
+        end
+    end
+
+    chop = 2
+    local perlin2 = get_perlin_data_xyz_tail(chop, 0)
+    cache_perlin_data_xyz(1, perlin2.seeds)
+    for x,y,z,rx,ry,rz in vchunk_bps(chop,0,0,0) do
+        local data = get_vchunk_data(chop,x,y,z)
+        srand(data.seed)
+        if perlin_noise_xyz(1, x/2^(chop+4), y/2^(chop+4), z/2^(chop+4)) > 0.25 then
+            set_pos(rx,ry,rz,"XAR_YING_FOREST_AIR_TOP")
         end
     end
 end

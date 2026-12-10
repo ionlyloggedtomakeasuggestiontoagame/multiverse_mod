@@ -19,5 +19,6 @@ function p.__main()
     set_pos(9,13,4,"XAR_STONEY_CHURCH_MAZE_KILO")
     create_rect("XAR_STONEY_CHURCH_WALL",9,14,2,10,15,2)
     set_pos(9,13,2,"block_cow_field_church_maze_entrance")
+    set_pos(9,14,2,"block_cow_field_church_locked_entrance")
     add_ment(7,9,3,"ment_monster_holy_cow")
 end

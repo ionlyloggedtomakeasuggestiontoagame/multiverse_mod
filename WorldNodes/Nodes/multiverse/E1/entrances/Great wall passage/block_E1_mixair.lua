@@ -12,4 +12,7 @@ function p.__main()
     else
         block_E1_2_air.E1_2_air()
     end
+    if randf() < 0.125 then
+        set_pos(8,8,8,"block_E2_rhombus_entrance")
+    end
 end

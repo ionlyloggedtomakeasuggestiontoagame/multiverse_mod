@@ -18,13 +18,13 @@ function p.create_yan_flower(dungeon,flowerbt,msg)
     --pillars around
     create_rect(flowerbt,3,3,11,3,3,15)
     add_bent(3,3,9, "bent_base_ring_pink_dest")
-    create_rect(flowerbt,3,12,11,3,12,15)
-    set_pos(3,12,11,"XAR_SOLID_BORING_EXPANDER")
-    set_pos(3,12,10,"XAR_ASCEND_SIMPLE")
-    create_rect(flowerbt,12,3,11,12,3,15)
-    add_bent(12,3,9, "bent_base_ring_green")
-    create_rect(flowerbt,12,12,11,12,12,15)
-    add_bent_s(12,12,9,"bent_base_txt",msg)
+    create_rect(flowerbt,3,11,11,3,11,15)
+    set_pos(3,11,11,"XAR_SOLID_BORING_EXPANDER")
+    set_pos(3,11,10,"XAR_ASCEND_SIMPLE")
+    create_rect(flowerbt,11,3,11,11,3,15)
+    add_bent(11,3,9, "bent_base_ring_green")
+    create_rect(flowerbt,11,11,11,11,11,15)
+    add_bent_s(11,11,9,"bent_base_txt",msg)
 
     --checks if there is air above, if so make the tips green
     if get_input_adj_bt(0,0,1) == "block_omniverse_yan_forest_air" then

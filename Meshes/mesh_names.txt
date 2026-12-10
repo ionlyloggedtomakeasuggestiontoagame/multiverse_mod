@@ -1,6 +1,6 @@
 #Format: name          tex_name               wavefront_file
 
-#extras
+##extras
 bent_custom_bh          block_black          sphere.obj
 large_box_case_edges		block_black		large_box_case_edges.obj
 pyramid		block_black		pyramid.obj
@@ -8,19 +8,37 @@ bent_txt_rat_jumpscare               txt                    large_box.obj
 bent_unknown_abstract               bent_unknown                    large_box.obj
 white_void               block_bright                    huge_box_inverted.obj
 
-#pictures
+##pictures
 bent_vault_door_image          vault_door_image          9_picture_box.obj
 bent_warning1_image          risk_of_head_injuries1          3_picture_box.obj
 bent_green_key_image		key_green		3_picture_box.obj
 bent_green_lock_image		lock_green		3_picture_box.obj
 bent_ruby_program_image          ruby_programming_language          9_picture_box.obj
+#E1
+bent_e1_mucube		E1_mucube		5_picture_box.obj
+bent_e1_abstractfields		E1_abstractfields		5_picture_box.obj
+bent_e1_bubblegum		E1_bubblegum		5_picture_box.obj
+bent_e1_duomaze		E1_duomaze		5_picture_box.obj
+bent_e1_oddmaze		E1_oddmaze		5_picture_box.obj
+bent_e1_forestbubble		E1_forestbubble		5_picture_box.obj
+bent_e1_tickdungeon		E1_tickdungeon		5_picture_box.obj
+bent_e1_voiddungeon		E1_voiddungeon		5_picture_box.obj
+bent_e1_ying		E1_ying		5_picture_box.obj
+bent_e1_code		E1_code		5_picture_box.obj
+bent_e1_glitch		E1_glitch		5_picture_box.obj
+bent_e1_amalgam		E1_amalgam		5_picture_box.obj
+bent_e1_keylock		E1_keylock		5_picture_box.obj
+bent_e1_minigun		E1_minigun		5_picture_box.obj
+bent_e1_rubber		E1_rubber		5_picture_box.obj
+bent_e1_sierpinski		E1_sierpinski		5_picture_box.obj
 
-#useables
+
+##useables
 bent_door_open_E1_key             bent_env_var_open_door_redblue_spiral             large_box.obj
 bent_key_E1             bent_key_E1             large_box.obj
 bent_armor_2000p             armor2000             large_box.obj
 
-#monsters
+##monsters
 MonsterMadGoblin          MonsterMadGoblin          sphere.obj
 MonsterCuteGoblin          MonsterCuteGoblin          sphere.obj
 MonsterBloodBoyGreatest          MonsterBloodBoyGreatest          sphere.obj

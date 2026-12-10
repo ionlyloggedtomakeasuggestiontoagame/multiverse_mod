@@ -23,9 +23,22 @@ function p.payload(level, bp)
             local bp2 = std.lbp_to_bp(vcp, lbp)
             --
             local block_type = ga_block_get(level, bp2)
-            if (block_type == "block_E1_1_door") or (block_type == "block_E1_2_door") then
+            local bent_type = ga_bent_get_type(level, bp2)
+
+            local remove_bts = {}
+            remove_bts["block_E1_1_door"] = true
+            remove_bts["block_E1_2_door"] = true
+
+            local remove_bents = {}
+            remove_bents["bent_door_open_E1_key"] = true
+
+            if (remove_bts[block_type]) then
                 --Removing the block.
-                ga_block_change_perm(level, bp2, "XAR_EMPTY_BORING")
+                ga_block_change_perm(level, bp2, "block_omniverse_yan_forest_air")
+            end
+            if(remove_bents[bent_type]) then
+                --Removing the bent used to open the door.
+                ga_bent_remove_perm(level, bp2)
             end
         end end end
         ga_bent_remove_perm(level, bp)

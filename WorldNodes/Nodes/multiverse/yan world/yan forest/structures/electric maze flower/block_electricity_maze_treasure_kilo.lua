@@ -8,5 +8,5 @@ function p.__main()
     set_pos(7,8,7,"block_big_maze_flower_treasure")
     set_pos(6,7,7,"block_cow_field_structure")
     set_pos(8,7,7,"block_electricity_maze_flower")
-    set_pos(7,7,6,"block_E1_cuboid")
+    set_pos(7,7,6,"block_E1_plants")
 end
