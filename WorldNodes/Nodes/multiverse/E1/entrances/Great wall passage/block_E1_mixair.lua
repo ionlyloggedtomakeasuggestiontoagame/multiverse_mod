@@ -13,6 +13,8 @@ function p.__main()
         block_E1_2_air.E1_2_air()
     end
     if randf() < 0.125 then
-        set_pos(8,8,8,"block_E2_rhombus_entrance")
+        set_pos(8,8,8,"XAR_YING_FOREST")
+        set_pos(8,8,7,"block_green_and_pink")
+        set_pos(8,8,6,"block_E2_flower")
     end
 end

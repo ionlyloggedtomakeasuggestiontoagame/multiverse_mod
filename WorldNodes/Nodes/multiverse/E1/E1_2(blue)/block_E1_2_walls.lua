@@ -69,7 +69,12 @@ function p.octahedron()
             create_rect("XAR_TAU_CAVE_MOSS_TOP",6,6,7,8,8,7)
         end
         if randf() > 0.75 then
-            set_pos(7,7,8,"XAR_MAHOGANY_AMMO")
+            if randf() > 0.5 then
+                set_pos(7,7,8,"XAR_MAHOGANY_AMMO")
+            else
+                set_pos(7,7,8,"block_E1_library")
+                set_pos(7,7,7,"XAR_TAU_CAVE_MOSS_TOP")
+            end
         end
     end
 end

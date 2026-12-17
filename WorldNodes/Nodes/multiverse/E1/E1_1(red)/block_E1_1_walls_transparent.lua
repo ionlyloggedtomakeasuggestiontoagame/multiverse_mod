@@ -1,10 +1,6 @@
-function p.__get_is_solid()
-    return true
-end
+function p.__get_is_solid() return true end
+function p.__get_tex() return "block_dark_concrete_red_border_transparent" end
 
-function p.__get_tex()
-    return "block_dark_concrete_red_border_transparent"
-end
 function p.__get_is_solid_visibly() return false end
 function p.__get_is_solid_visibly_glass() return true end
 function p.__get_is_partially_transparent() return true end

@@ -42,9 +42,10 @@ function p.__main()
             if randf() > 0.01 then
                 set_pos(x,y,z+1,"XAR_YING_FOREST") 
             else
-                local pyramid = {"block_minigun_pyramid_big","XAR_SMALL_CANNON_PYRAMID","XAR_LARGE_CANNON_PYRAMID","XAR_SPONGE_PURE_PYRAMID"}
+                local pyramid = {"block_minigun_pyramid_big","XAR_SMALL_CANNON_PYRAMID","XAR_LARGE_CANNON_PYRAMID","XAR_SPONGE_PURE_PYRAMID","block_E1_library"}
                 local pyramidtype = pyramid[randi(1,#pyramid)]
                 set_pos(x,y,z+1,pyramidtype)
+                --library isnt a pyramid but its gonna go in these donuts too
             end
         end
     end

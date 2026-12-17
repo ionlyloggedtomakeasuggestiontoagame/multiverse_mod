@@ -168,7 +168,7 @@ function dectohex(number)
         number = number * -1
     end
 
-    local hexstr    = '0123456789ABCDEF'
+    local hexstr    = '0123456789abcdef'
     local result    = ''
 
     while number > 0 do

@@ -296,7 +296,7 @@ function p.main()
     -- ga_block_set_f(42, std.bp(1,2,3), "var", 3.14)
     -- ga_block_set_v(42, std.bp(1,2,3), "var", std.vec(1,2,3))
     -- ga_block_set_s(42, std.bp(1,2,3), "var", "bar")
-    -- ga_bt_get_solid_physically("grass")
+    -- ga_bt_get_physically_solid("grass")
 
     -- ga_set_respawn_point("EMPTY_PATH", std.bp(1,2,3))
     -- ga_add_waypoint_sloppy("EMPTY_PATH", "name")

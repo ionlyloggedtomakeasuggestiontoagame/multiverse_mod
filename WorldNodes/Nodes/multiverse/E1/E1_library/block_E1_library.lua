@@ -1,9 +1,10 @@
-function p.__get_is_solid() return false end
-function p.__get_tex() return "" end
+function p.__get_is_solid() return true end
+function p.__get_tex() return "block_dan_house_library" end
 
 function p.__main()
     set_default_block("block_E1_mixair")
     --main parts
+    create_rect("XAR_YING_FOREST",0,0,0,15,15,0)
     create_rect("block_E1_1_library_wall",2,2,0,6,6,12)
     create_rect("block_E1_2_library_wall",9,9,0,13,13,12)
     add_bent_s(4,4,15,"bent_base_txt","This is the ^x00ff00E1/1 Library:\n\n ^!The library for the E1 zone of the multiverse.\n\nThe entrance is at the bottom.")
@@ -88,8 +89,33 @@ function p.__main()
     block_set_s(3, 3, 3, "info", "keylock")
     block_set_s(5, 3, 3, "info", "minigun")
 
+    --E1_2 part
+    create_rect("block_E1_library_2_info",10,10,2,12,12,3)
+    create_rect("XAR_EMPTY_BORING",11,12,1,11,12,9)
+    create_rect("XAR_EMPTY_BORING",10,10,9,11,11,9)
+    block_set_s(12, 12, 2, "info", "jade")
+    block_set_s(12, 11, 2, "info", "pyrite")
+    block_set_s(10, 10, 2, "info", "cityrine")
+    block_set_s(10, 12, 2, "info", "bismuth")
+    block_set_s(10, 11, 2, "info", "onyx")
+    block_set_s(12, 10, 2, "info", "mazepyra")
+    block_set_s(11, 11, 2, "info", "crystals")
+    block_set_s(11, 10, 2, "info", "ametrine")
+    block_set_s(11, 11, 3, "info", "mountain")
+    block_set_s(12, 11, 3, "info", "pearlw")
+    block_set_s(11, 10, 3, "info", "pearlp")
+    block_set_s(10, 11, 3, "info", "pearlb")
+    set_pos(12,12,3,"block_E1_2_library_wall")
+    set_pos(10,12,3,"block_E1_2_library_wall")
+    set_pos(12,10,3,"block_E1_2_library_wall")
+    set_pos(10,10,3,"block_E1_2_library_wall")
+
     --E1 mucube part and E2
     set_pos(7,8,9,"block_E1_library_1_info")
     block_set_s(7, 8, 9, "info", "mucube")
+    set_pos(6,7,9,"block_E1_library_1_info")
+    block_set_s(6, 7, 9, "info", "holes")
+    set_pos(8,7,9,"block_E1_library_2_info")
+    block_set_s(8, 7, 9, "info", "E2")
     
 end

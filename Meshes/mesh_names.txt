@@ -14,8 +14,11 @@ bent_warning1_image          risk_of_head_injuries1          3_picture_box.obj
 bent_green_key_image		key_green		3_picture_box.obj
 bent_green_lock_image		lock_green		3_picture_box.obj
 bent_ruby_program_image          ruby_programming_language          9_picture_box.obj
-#E1
+##E1
 bent_e1_mucube		E1_mucube		5_picture_box.obj
+bent_e1_e2flower		E1_E2flower		5_picture_box.obj
+bent_e1_holes		E1_holes		5_picture_box.obj
+#E1_1
 bent_e1_abstractfields		E1_abstractfields		5_picture_box.obj
 bent_e1_bubblegum		E1_bubblegum		5_picture_box.obj
 bent_e1_duomaze		E1_duomaze		5_picture_box.obj
@@ -31,6 +34,20 @@ bent_e1_keylock		E1_keylock		5_picture_box.obj
 bent_e1_minigun		E1_minigun		5_picture_box.obj
 bent_e1_rubber		E1_rubber		5_picture_box.obj
 bent_e1_sierpinski		E1_sierpinski		5_picture_box.obj
+#E1_2
+bent_e1_jade		E1_jade		5_picture_box.obj
+bent_e1_onyx		E1_onyx		5_picture_box.obj
+bent_e1_ametrine		E1_ametrine		5_picture_box.obj
+bent_e1_bismuth		E1_bismuth		5_picture_box.obj
+bent_e1_cityrine		E1_cityrine		5_picture_box.obj
+bent_e1_crystals		E1_crystals		5_picture_box.obj
+bent_e1_pyrite		E1_pyrite		5_picture_box.obj
+bent_e1_mazepyra		E1_mazepyra		5_picture_box.obj
+bent_e1_mountain		E1_mountain		5_picture_box.obj
+bent_e1_pearlw		E1_pearlw		5_picture_box.obj
+bent_e1_pearlb		E1_pearlb		5_picture_box.obj
+bent_e1_pearlp		E1_pearlp		5_picture_box.obj
+
 
 
 ##useables
@@ -53,4 +70,4 @@ MonsterYinYangBlue          MonsterYinYangBlue          sphere.obj
 MonsterGhostRat			MonsterRatMinorInverted		sphere_inverted.obj
 MonsterTwistedRat			MonsterRatMinor		sphere_twisted.obj
 MonsterKingRat			MonsterKingRat		sphere_high.obj
-MonsterMadGoblin          MonsterMadGoblin          sphere.obj
+MonsterGator          MonsterGator          sphere.obj

@@ -24,6 +24,7 @@ set block_error nearest_neighbor true
 
 ##concrete
 block_dark_concrete_yellow_border  _  Blocks/block_dark_concrete_yellow_border.jpg
+block_dark_concrete_no_border  _  Blocks/block_dark_concrete_no_border.jpg
 block_dark_concrete_red_border_transparent a Blocks/block_dark_concrete_red_border_transparent.png
 block_green_and_pink_border _ Blocks/block_green_and_pink_border.jpg
 
@@ -63,6 +64,7 @@ block_metronome_tick  _  Blocks/block_metronome_tick.jpg
 block_metronome_tack  _  Blocks/block_metronome_tack.jpg
 lock_green _ Blocks/lock_green.jpg
 block_yellow_black_striped_maze  _  Blocks/block_yellow_black_striped_maze.jpg
+block_concrete_checker_brown_transparent  a  Blocks/block_concrete_checker_brown_transparent.png
 
 #############################################
 #                 monsters
@@ -80,6 +82,7 @@ MonsterIoliteRock _ Monsters/Crystal/monster_iolite_rock.png
 MonsterYinYangBlue _ Monsters/monster_yinyang_blue.jpg
 MonsterRatMinorInverted _ Monsters/monster_rat_minor_inverted.jpg
 MonsterKingRat _ Monsters/monster_king_rat.jpg
+MonsterGator _ Monsters/monster_aligator.jpg
 
 ##############################################
 #                 pictures
@@ -90,23 +93,42 @@ risk_of_head_injuries1 _ Pictures/warning_sign_1.jpg
 ruby_programming_language a Pictures/Ruby_programming_language.png
 
 ##E1
-
 E1_mucube _ Pictures/E1/E1_mucube.png
-E1_abstractfields _ Pictures/E1/E1_abstractfields.png
-E1_bubblegum _ Pictures/E1/E1_bubblegum.png
-E1_duomaze _ Pictures/E1/E1_duomaze.png
-E1_oddmaze _ Pictures/E1/E1_oddmaze.png
-E1_forestbubble _ Pictures/E1/E1_forestbubble.png
-E1_tickdungeon _ Pictures/E1/E1_tickdungeon.png
-E1_voiddungeon _ Pictures/E1/E1_voiddungeon.png
-E1_amalgam _ Pictures/E1/E1_amalgam.png
-E1_code _ Pictures/E1/E1_code.png
-E1_glitch _ Pictures/E1/E1_glitch.png
-E1_keylock _ Pictures/E1/E1_keylock.png
-E1_minigun _ Pictures/E1/E1_minigun.png
-E1_rubber _ Pictures/E1/E1_rubber.png
-E1_sierpinski _ Pictures/E1/E1_sierpinski.png
-E1_ying _ Pictures/E1/E1_ying.png
+E1_E2flower _ Pictures/E1/E1_E2flower.png
+E1_holes _ Pictures/E1/E1_holes.png
+
+#E1_1
+
+E1_abstractfields _ Pictures/E1/1/E1_abstractfields.png
+E1_bubblegum _ Pictures/E1/1/E1_bubblegum.png
+E1_duomaze _ Pictures/E1/1/E1_duomaze.png
+E1_oddmaze _ Pictures/E1/1/E1_oddmaze.png
+E1_forestbubble _ Pictures/E1/1/E1_forestbubble.png
+E1_tickdungeon _ Pictures/E1/1/E1_tickdungeon.png
+E1_voiddungeon _ Pictures/E1/1/E1_voiddungeon.png
+E1_amalgam _ Pictures/E1/1/E1_amalgam.png
+E1_code _ Pictures/E1/1/E1_code.png
+E1_glitch _ Pictures/E1/1/E1_glitch.png
+E1_keylock _ Pictures/E1/1/E1_keylock.png
+E1_minigun _ Pictures/E1/1/E1_minigun.png
+E1_rubber _ Pictures/E1/1/E1_rubber.png
+E1_sierpinski _ Pictures/E1/1/E1_sierpinski.png
+E1_ying _ Pictures/E1/1/E1_ying.png
+
+#E1_2
+
+E1_jade _ Pictures/E1/2/E1_jade.png
+E1_onyx _ Pictures/E1/2/E1_onyx.png
+E1_ametrine _ Pictures/E1/2/E1_ametrine.png
+E1_bismuth _ Pictures/E1/2/E1_bismuth.png
+E1_cityrine _ Pictures/E1/2/E1_cityrine.png
+E1_crystals _ Pictures/E1/2/E1_crystals.png
+E1_pyrite _ Pictures/E1/2/E1_pyrite.png
+E1_mazepyra _ Pictures/E1/2/E1_mazepyra.png
+E1_mountain _ Pictures/E1/2/E1_mountain.png
+E1_pearlw _ Pictures/E1/2/E1_pearlw.png
+E1_pearlb _ Pictures/E1/2/E1_pearlb.png
+E1_pearlp _ Pictures/E1/2/E1_pearlp.png
 
 ##############################################
 #                 bents
