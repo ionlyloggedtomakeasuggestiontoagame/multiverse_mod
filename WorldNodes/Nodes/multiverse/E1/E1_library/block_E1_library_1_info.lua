@@ -12,7 +12,7 @@ function p.__main()
     if chunk_get_s("info") == "abstract" then
         create_rect("block_E1_1_library_wall",0,0,0,15,15,0)
         create_rect("block_E1_1_library_wall",4,15,1,12,15,12)
-        add_bent_s(11,14,11,"bent_base_txt","This is the ^x00ffffAbstract Fields^!, a place of E1 full of weird things happening inside.")
+        add_bent_s(11,14,11,"bent_base_txt","This is the ^x00ffffAbstract Fields^!, a place of E1 full of weird things happening inside, it is also filled with stripes like green spiral vines with donut shapes around and Ying forests (and so, waypoints), walls with holes and I2 itself.")
         add_bent_s(11,14,9,"bent_base_txt","Can be found in E1 red grid.")
         add_bent(7,14,9,"bent_e1_abstractfields")
     end
@@ -75,7 +75,7 @@ function p.__main()
     if chunk_get_s("info") == "keylock" then
         create_rect("block_E1_1_library_wall",0,0,0,15,15,0)
         create_rect("block_E1_1_library_wall",4,15,1,12,15,12)
-        add_bent_s(11,14,11,"bent_base_txt","This is a Keylock Dungeon, different from other dungeons, it has 2 structures, your objective is to grab a key and unlock as many locks as u can find in a small amount of time.")
+        add_bent_s(11,14,11,"bent_base_txt","This is a Keylock Dungeon, different from other dungeons, it has 2 structures, your objective is to grab a key and unlock as many locks as u can find in a small amount of time, it also hides a small thing that relates to a thing in the other side")
         add_bent_s(11,14,9,"bent_base_txt","Can be found in abstract fields porous walls.")
         add_bent(7,14,9,"bent_e1_keylock")
     end

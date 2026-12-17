@@ -9,6 +9,6 @@ function p.__main()
     add_bent_s(7,7,8,"bent_key_green","E2_key")
     add_bent_s(7,7,14,"bent_base_txt","This is an E2 key, it is 40 seconds long.")
     omniverse.txtpeople(7,7,12,"Oh yeah!")
-    bent_set_param_i(7, 7, 8, 40)
+    bent_set_param_i(7, 7, 8, 60)
 
 end

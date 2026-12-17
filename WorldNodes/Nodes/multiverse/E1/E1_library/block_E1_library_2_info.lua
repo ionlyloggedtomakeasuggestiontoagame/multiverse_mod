@@ -98,7 +98,7 @@ function p.__main()
     if chunk_get_s("info") == "pearlb" then
         create_rect("block_E1_2_library_wall",0,0,0,15,15,0)
         create_rect("block_E1_2_library_wall",4,0,1,12,0,12)
-        add_bent_s(11,1,11,"bent_base_txt","This is a ^x888888Black pearl^!, Many similarities to a white pearl except with a special thing inside")
+        add_bent_s(11,1,11,"bent_base_txt","This is a ^x888888Black pearl^!, Many similarities to a white pearl except with a special thing inside that relates to something in the other side")
         add_bent_s(11,1,9,"bent_base_txt","Can be found inside spike crystals.")
         add_bent(7,0,9,"bent_e1_pearlb")
     end

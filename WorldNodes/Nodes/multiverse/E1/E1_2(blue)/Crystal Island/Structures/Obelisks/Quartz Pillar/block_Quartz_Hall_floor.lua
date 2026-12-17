@@ -11,7 +11,11 @@ function p.__main()
             local structure = {"block_white_pyramid_big","block_quartz_rich_mountain","block_shining_pearl_box"}
             local structuretype = structure[randi(1,#structure)]
             if structuretype == "block_shining_pearl_box" then
-                set_pos(x,y,z+1,structuretype)
+                if randf() > 0.1/32 then
+                    set_pos(x,y,z+1,"block_shining_pearl_box")
+                else
+                    set_pos(x,y,z+1,"block_dark_pearl_box")
+                end
             else
                 set_pos(x,y,z,structuretype)
             end
