@@ -5,7 +5,7 @@ function p.__main()
     set_default_block("block_air")
     set_pos(7,7,7,"debug_upgrades")
     for x,y,z in bps(0,0,0,15,15,15) do
-        if randi(0,1) == 1 then
+        if randi(0,1) then
             local guntype = randi(0,9)
             local upgrades = {"_ammo_cap","_damage"}
             if (guntype == 0) or (guntype == 1) or (guntype == 2) or (guntype == 4) or (guntype == 5) or (guntype == 6) or (guntype == 9) then

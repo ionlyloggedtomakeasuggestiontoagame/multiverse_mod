@@ -14,4 +14,6 @@ function p.__main()
     create_rect("block_stopper_big_gravity_y_neg", 1,13,1, 14,13,14)
     create_rect("XAR_MOSSY_AIR_ASCEND_RECURSIVE_TOP", 1,14,1,14,14,14)
     set_pos(7,14,7,"block_sky_flower_treasure")
+    add_bent(14,2,14,"bent_gold_once_100")
+    add_bent_s(12,2,14,"bent_base_txt","Hopefully you found a way to skip the ring and not cheat, didnt you?")
 end

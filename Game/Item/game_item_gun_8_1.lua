@@ -70,6 +70,7 @@ function p.use_common(mode)
                 end
             end
         end
+        --game_ment_emp.detonate_rat_emp(viewer_level, viewer_pos, radius, stun_len, damage)
         game_play_wep_sound.play(8,1)
         game_play_wep_sound.play(8,2)
     end

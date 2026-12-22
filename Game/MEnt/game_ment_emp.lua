@@ -42,6 +42,59 @@ function p.detonate_emp(level, lp, radius, stun_len, damage)
     ga_ment_end()
 end
 
+local rats = {"ment_monster_rat_bilge_minor","ment_monster_rat_minor","ment_monster_rat_lesser","ment_monster_rat","ment_monster_rat_greater","ment_monster_rat_ghost","ment_monster_rat_twisted","ment_monster_king_rat"}
+function p.detonate_rat_emp(level, lp, radius, stun_len, damage)
+    --Doing the effect.
+    --This is tricky.  Even though we only care about ments in level level,
+    --their index level might be < level, so we have to consider those
+    --levels as well.
+    local ments = ga_ment_sphere_query(level, level - 5, level, lp, radius)
+    local dmg = math.floor(damage * 2000000000)
+    for _, v in pairs(ments) do
+        local inst_id = v.inst_id
+        if ga_ment_get_level(inst_id) == level
+            and ga_ment_get_i(inst_id, "__team_id_target") == 2
+            and rats[ga_ment_get_type(inst_id)]
+        then
+            game_ment_health.take_damage(inst_id, dmg)
+        end
+    end
+
+    --Creating EMP rat blast ment.
+    local index_data = std.ment_get_index_level(level, radius)
+    local index_level = index_data.level
+    local index_radius = index_data.radius
+    ga_print("game_ment_emp.detonate_emp: index_radius = " .. tostring(index_radius))
+    local index_lp = ga_convert_lp(level, index_level, lp).value
+    local game_time = ga_get_sys_f("game.time.total")
+    ga_ment_start(index_level, index_lp, "ment_emp_rat_blast")
+    ga_ment_init_set_f("__game_end_time", game_time + stun_len)
+    ga_ment_init_set_f("emp_start_time", game_time)
+    ga_ment_init_set_f("__radius", index_radius*4)
+    ga_ment_init_set_i("damage", damage*2000000000)
+    ga_ment_init_set_i("effect_level", level)
+    ga_ment_end()
+end
+
+function p.add_to_live(inst_id)
+    p.add_to_live_helper(inst_id)
+
+    p.emp_stun_end_maybe(inst_id)
+end
+
+function p.add_to_live_helper(inst_id)
+    --Seeing if inside an EMP blast, and if so applying it.
+    p.ment_see_if_in_emp_sphere_and_apply(inst_id)
+
+    --Dealing with alarm for emp effect ending.
+    local type_name = ga_ment_get_type(inst_id)
+    if( not ga_ment_type_var_exists(type_name, "emp_stun_endtime") ) then return end
+    local stun_end = ga_ment_get_f(inst_id, "emp_stun_endtime")
+    local game_time = ga_get_game_time()
+    if( stun_end < game_time ) then return end --Right?
+    ga_ment_set_alarm(inst_id, stun_end, "emp_stun_end")
+end
+
 function p.add_to_live(inst_id)
     p.add_to_live_helper(inst_id)
 
@@ -81,6 +134,18 @@ function p.ment_see_if_in_emp_sphere_and_apply(inst_id)
             local stun_end_time = ga_ment_get_f(hit_inst_id, "__game_end_time")
             local damage = ga_ment_get_i(hit_inst_id, "damage")
             p.emp_stun(inst_id, short_end_time, stun_end_time, damage)
+        end
+        if( hit_ment_type == "ment_emp_rat_blast" and
+            ment_level == ga_ment_get_i(hit_inst_id, "effect_level") )
+        then
+            for i,d in ipairs(rats) do
+                if hit_ment_type == d then
+                    local stun_start_time = ga_ment_get_f(hit_inst_id, "emp_start_time")
+                    local short_end_time = stun_start_time + p.get_short_stun_len()
+                    local stun_end_time = ga_ment_get_f(hit_inst_id, "__game_end_time")
+                    local damage = ga_ment_get_i(hit_inst_id, "damage")                        p.emp_stun(inst_id, short_end_time, stun_end_time, damage)
+                end
+            end
         end
     end
 end

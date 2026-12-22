@@ -727,7 +727,7 @@ function p.get_curved_damage_helper(wep, mode)
         local main_damage = game_difficulty_curve.curve_player_damage2(4+lev, 8)
         if mode == 1 then return 0 end
         if mode == 2 then return main_damage end
-        if mode == 3 then return main_damage^(1/3) end
+        if mode == 3 then return main_damage end
     end
     if wep == 9 then
         local primary_damage = game_difficulty_curve.curve_player_damage2(4+lev, 1000)
